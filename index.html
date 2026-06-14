@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparateur de Villes (D3.js)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>🇫🇷 Comparateur de Territoires</h1>
+        <p>Projet Web - Villes de +20 000 habitants</p>
+    </header>
+
+    <div class="controls">
+        <div class="select-group">
+            <label>Ville 1 :</label>
+            <select id="select-city-1"><option disabled selected>Choisir une ville...</option></select>
+        </div>
+        <div class="select-group">
+            <label>Ville 2 :</label>
+            <select id="select-city-2"><option disabled selected>Choisir une ville...</option></select>
+        </div>
+        <button id="btn-compare">COMPARER</button>
+    </div>
+
+    <main>
+        <section id="map-container">
+            <h2>Carte des villes (> 20k hab)</h2>
+            <div id="d3-map"></div>
+        </section>
+
+        <section id="dashboard" style="display:none;">
+            <h2>Comparaison des Données</h2>
+            
+            <div class="stats-container">
+                <div id="info-city-1" class="city-card"></div>
+                <div id="info-city-2" class="city-card"></div>
+            </div>
+
+            <div class="chart-box">
+                <h3>Température Actuelle (°C)</h3>
+                <div id="chart-meteo"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
